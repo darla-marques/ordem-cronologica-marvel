@@ -1,0 +1,134 @@
+:root {
+  --bg: #0f1216;
+  --card: #171b22;
+  --accent: #e62429; /* vermelho Marvel */
+  --text: #e6e6e6;
+  --muted: #9aa3ad;
+  --border: #2a2f37;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(180deg, #0b0e12 0%, #0f1216 100%);
+  color: var(--text);
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.header {
+  padding: 32px 20px;
+  text-align: center;
+  border-bottom: 1px solid var(--border);
+}
+
+.header h1 {
+  margin: 0 0 8px;
+  font-size: 28px;
+  letter-spacing: 0.3px;
+}
+
+.subtitle {
+  margin: 0;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 28px 20px 40px;
+}
+
+.list-section {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 10px 24px rgba(0,0,0,0.25);
+}
+
+.mcu-list {
+  counter-reset: item;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.mcu-list > li {
+  position: relative;
+  display: grid;
+  grid-template-columns: 52px 1fr;
+  gap: 16px;
+  align-items: start;
+  padding: 16px 14px;
+  border-bottom: 1px solid var(--border);
+}
+
+.mcu-list > li:last-child {
+  border-bottom: none;
+}
+
+.mcu-list > li::before {
+  counter-increment: item;
+  content: counter(item);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  margin-top: 4px;
+  border-radius: 8px;
+  background: var(--accent);
+  color: white;
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(230,36,41,0.4);
+}
+
+.mcu-list h3 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.mcu-list p {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.notes {
+  margin-top: 24px;
+  background: #12161d;
+  border: 1px dashed var(--border);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.notes h2 {
+  margin: 0 0 10px;
+  font-size: 18px;
+}
+
+.notes ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.notes li {
+  margin: 8px 0;
+}
+
+.footer {
+  margin-top: 16px;
+  padding: 20px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 14px;
+}
+.abelhinha {
+  width: 100px;
+  margin-top: 12px;
+  border-radius: 8px;
+}
